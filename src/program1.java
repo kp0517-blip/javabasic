@@ -1,19 +1,10 @@
 import java.util.Scanner;
 
-class program1 {
+public class program1 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        double number1 = sc.nextDouble();
-        double number2 = sc.nextDouble();
-
-        double add = number1 + number2;
-        double sub = number1 - number2;
-        double mul = number1 * number2;
-        double div = number1 / number2;
-
-        System.out.println(add);
-        System.out.println(sub);
-        System.out.println(mul);
-        System.out.println(div);
+        double celsius = sc.nextDouble();
+        double fahrenheitResult = (celsius * 9 / 5) + 32;
+        System.out.println("The " + celsius + " celsius is " + fahrenheitResult + " fahrenheit");
     }
 }
